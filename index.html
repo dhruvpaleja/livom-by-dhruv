@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Livom.ch – Modulare Sofas mit Gemütlichkeitsgarantie (Konzept)</title>
+<meta name="description" content="Unaufgeforderter Neubau der Livom-Startseite von Dhruv Paleja. Gleiche Inhalte, gleiche Marke, ein Zehntel der Ladegrösse.">
+<link rel="preconnect" href="https://livom.ch" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="https://livom.ch/cdn/shop/t/89/assets/LibreCaslonCondensed-Regular.woff2" crossorigin>
+<style>
+@font-face{font-family:"LibreCaslonCondensed";src:url(https://livom.ch/cdn/shop/t/89/assets/LibreCaslonCondensed-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"LibreCaslonCondensed";src:url(https://livom.ch/cdn/shop/t/89/assets/LibreCaslonCondensed-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(https://livom.ch/cdn/fonts/inter/inter_n4.b2a3f24c19b4de56e8871f609e73ca7f6d2e2bb9.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(https://livom.ch/cdn/fonts/inter/inter_n7.02711e6b374660cfc7915d1afc1c204e633421e4.woff2) format("woff2");font-weight:600 700;font-display:swap}
+:root{
+ --ink:#1a1a1a;--black:#000;--white:#fff;--lime:#b5ba44;--grey:#ededed;--grey2:#f2f2f2;--olive:#333d29;--line:rgba(26,26,26,.12);
+ --serif:"LibreCaslonCondensed","LibreCaslon Fallback",Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+ --pad:clamp(20px,4vw,56px);--max:1440px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16px/1.6 var(--sans);color:var(--ink);background:var(--white)}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;letter-spacing:0}
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;font:600 15px/1 var(--sans);text-decoration:none;border:1px solid var(--black);background:var(--black);color:var(--white);border-radius:0;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--white);color:var(--black)}
+.btn.light{background:var(--white);color:var(--black);border-color:var(--white)}
+.btn.light:hover{background:transparent;color:var(--white)}
+.btn.ghost{background:transparent;color:var(--white);border-color:var(--white)}
+.btn.ghost:hover{background:var(--white);color:var(--black)}
+.link{font-weight:600;text-underline-offset:4px}
+.sec{padding:clamp(56px,8vw,112px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:clamp(24px,3vw,40px)}
+.sec-head h2{font-size:clamp(36px,4.6vw,60px)}
+
+/* announcement + header */
+.ann{background:var(--black);color:var(--white);font-size:13px;text-align:center;padding:9px var(--pad)}
+.ann b{font-weight:600}
+header{position:sticky;top:0;z-index:30;background:var(--white);border-bottom:1px solid var(--line)}
+.hdr{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;height:68px}
+.logo svg{height:20px;width:auto;fill:currentColor}
+nav.main{display:flex;justify-content:center;gap:clamp(18px,2.4vw,36px)}
+nav.main a{font:20px/1 var(--serif);text-decoration:none}
+nav.main a:hover{text-decoration:underline;text-underline-offset:6px}
+.icons{display:flex;gap:18px;align-items:center;font-size:14px}
+.icons svg{width:22px;height:22px}
+.burger{display:none;background:none;border:0;cursor:pointer}
+
+/* hero */
+.hero{position:relative;height:min(86vh,860px);min-height:560px;color:var(--white);overflow:hidden;background:#24403f}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.18) 55%,rgba(0,0,0,0) 100%)}
+.hero .in{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(40px,7vw,96px)}
+.hero h1{font-size:clamp(56px,8.4vw,128px);max-width:9ch}
+.hero p{font-size:clamp(17px,1.5vw,20px);max-width:44ch;margin:20px 0 30px}
+.hero .offer{display:block;margin-top:8px;font-weight:600}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.usp{background:var(--grey);font-size:14px;text-align:center;padding:14px var(--pad)}
+.usp span{white-space:nowrap}
+
+/* press */
+.press{background:var(--black);padding:26px 0;overflow:hidden}
+.press .row{display:flex;gap:clamp(40px,6vw,88px);align-items:center;justify-content:center;flex-wrap:wrap}
+.press img{height:34px;width:auto;filter:brightness(0) invert(1);opacity:.85}
+
+/* product rail */
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 3*20px)/4);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin}
+.card{scroll-snap-align:start;text-decoration:none}
+.card .ph{position:relative;background:var(--grey2);aspect-ratio:4/3;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .ph img{transform:scale(1.03)}
+.badge{position:absolute;left:12px;top:12px;display:flex;gap:6px}
+.badge span{background:var(--black);color:var(--white);font-size:12px;font-weight:600;padding:4px 8px}
+.badge span.alt{background:var(--white);color:var(--ink)}
+.card h3{font:500 22px/1.15 var(--serif);margin:14px 0 6px}
+.price{font-size:15px}
+.price s{color:#777;margin-left:8px}
+.price b{font-weight:600}
+
+/* 2 looks */
+.looks{background:var(--black);color:var(--white)}
+.looks .grid{display:grid;grid-template-columns:minmax(280px,4fr) 8fr;gap:clamp(28px,4vw,64px);align-items:center}
+.looks h2{font-size:clamp(48px,6vw,88px)}
+.looks p{color:#d9d9d9;margin:20px 0 28px;max-width:38ch}
+.looks ul{list-style:none;margin:0 0 30px;font-size:15px}
+.looks li{padding:10px 0;border-top:1px solid rgba(255,255,255,.18)}
+.ba{position:relative;aspect-ratio:1/1;max-height:720px;width:100%;overflow:hidden;background:#efeceb;user-select:none;touch-action:pan-y}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .top{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:var(--white);transform:translateX(-1px);pointer-events:none}
+.ba .knob{position:absolute;top:50%;left:var(--x,50%);width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:var(--white);display:grid;place-items:center;box-shadow:0 2px 10px rgba(0,0,0,.25);pointer-events:none}
+.ba .knob svg{width:26px;height:26px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba .lab{position:absolute;bottom:16px;font-size:13px;font-weight:600;background:rgba(255,255,255,.92);color:var(--ink);padding:6px 10px}
+.ba .l1{left:16px}.ba .l2{right:16px}
+
+/* highlights */
+.hl{background:var(--lime);color:var(--black)}
+.hl .grid{display:grid;grid-template-columns:4fr 8fr;gap:clamp(28px,4vw,64px);align-items:start}
+.hl h2{font-size:clamp(40px,5vw,72px)}
+.hl .intro p{margin-top:20px;max-width:34ch}
+.hl .rail{grid-auto-columns:minmax(220px,1fr)}
+.tile{scroll-snap-align:start}
+.tile .ph{aspect-ratio:3/4;overflow:hidden;background:#a4a93c}
+.tile img,.tile video{width:100%;height:100%;object-fit:cover}
+.tile h3{font:500 24px/1.1 var(--serif);margin-top:14px}
+.tile p{font-size:14px}
+
+/* covers */
+.covers .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.covers .ph{aspect-ratio:4/5;background:var(--grey2);overflow:hidden}
+.covers video{width:100%;height:100%;object-fit:cover}
+.covers h3{font-size:32px;margin:18px 0 6px}
+.covers p{font-size:15px;max-width:36ch}
+
+/* vision */
+.vision{position:relative;color:var(--white);background:var(--black);overflow:hidden}
+.vision video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.vision .in{position:relative;display:grid;grid-template-columns:6fr 5fr;gap:48px;align-items:end;min-height:min(80vh,720px);padding-top:120px;padding-bottom:clamp(56px,7vw,96px)}
+.vision h2{font-size:clamp(52px,7vw,112px)}
+.vision ol{list-style:none;font:28px/1.2 var(--serif)}
+.vision li{padding:16px 0;border-top:1px solid rgba(255,255,255,.3)}
+.vision li span{display:block;font:15px/1.5 var(--sans);color:#ddd;margin-top:4px}
+
+/* discover */
+.disc .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.disc a{text-decoration:none;display:block}
+.disc .ph{aspect-ratio:1/1;overflow:hidden;background:var(--grey2)}
+.disc img{width:100%;height:100%;object-fit:cover}
+.disc h3{font-size:30px;margin:16px 0 10px}
+.disc span{font-weight:600;text-decoration:underline;text-underline-offset:4px}
+
+/* reviews */
+.rev{background:var(--grey)}
+.rev .rail{grid-auto-columns:minmax(280px,1fr)}
+.quote{background:var(--white);padding:28px;scroll-snap-align:start;display:flex;flex-direction:column;gap:12px}
+.stars{color:#ffb74a;letter-spacing:2px;font-size:16px}
+.quote h3{font:500 26px/1.1 var(--serif)}
+.quote p{font-size:15px;flex:1}
+.quote small{color:#666;font-size:13px}
+
+/* inspiration */
+.insp .rail{grid-auto-columns:minmax(260px,1fr)}
+.insp .ph{aspect-ratio:4/5;background:#e9e7e4;overflow:hidden}
+.insp img{width:100%;height:100%;object-fit:cover}
+.insp small{display:block;margin-top:14px;color:#666;font-size:13px}
+
+/* faq */
+.faq{background:var(--grey2)}
+.faq .grid{display:grid;grid-template-columns:4fr 8fr;gap:clamp(28px,4vw,64px)}
+.faq h2{font-size:clamp(40px,5vw,64px)}
+details{border-top:1px solid var(--line);padding:22px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;font:500 24px/1.2 var(--serif);display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-family:var(--sans);font-weight:400}
+details[open] summary:after{content:"–"}
+details p{margin-top:12px;max-width:62ch}
+
+/* footer */
+footer{background:var(--olive);color:var(--white);padding:72px 0 28px}
+.ft{display:grid;grid-template-columns:5fr 2fr 2fr 3fr;gap:40px}
+.ft .big{font:clamp(40px,4.4vw,64px)/1 var(--serif)}
+.ft h4{font:600 14px/1.4 var(--sans);margin-bottom:12px;color:#cfd3c6}
+.ft ul{list-style:none;font-size:15px;line-height:2}
+.ft a{text-decoration:none}
+.ft a:hover{text-decoration:underline}
+.ft .logo{display:inline-block;color:var(--white);margin-bottom:28px}.ft .logo svg{height:22px}
+.fbot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;border-top:1px solid rgba(255,255,255,.2);margin-top:56px;padding-top:22px;font-size:13px;color:#cfd3c6}
+.credit{background:var(--white);color:#666;font-size:12px;text-align:center;padding:12px var(--pad)}
+.credit button{font:inherit;color:var(--ink);background:none;border:0;text-decoration:underline;cursor:pointer}
+
+/* change log dialog */
+dialog{border:0;padding:0;margin:auto;width:min(1100px,94vw);max-width:94vw;max-height:90vh;overflow:auto;background:var(--white);color:var(--ink)}
+.dlg *{min-width:0}.dlg table{table-layout:fixed}.dlg td,.dlg th{overflow-wrap:anywhere}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.dlg{padding:clamp(20px,3vw,40px)}
+.dlg h2{font-size:clamp(32px,3.6vw,48px);margin-bottom:6px}
+.dlg .cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:22px 0}
+.dlg figure img{border:1px solid var(--line)}
+.dlg figcaption{font-size:13px;margin-top:8px;color:#555}
+.dlg table{width:100%;border-collapse:collapse;font-size:15px}
+.dlg td,.dlg th{text-align:left;padding:10px 8px;border-top:1px solid var(--line)}
+.dlg th{font-weight:600}
+.dlg .x{float:right;background:none;border:0;font-size:28px;cursor:pointer;line-height:1}
+
+@media (max-width:1100px){.rail{grid-auto-columns:calc((100% - 20px)/2.3)}nav.main{gap:16px}nav.main a{font-size:18px}}
+@media (max-width:860px){
+ nav.main{display:none}.burger{display:block}.hdr{grid-template-columns:auto 1fr auto}.logo{justify-self:center;grid-column:2}.burger{grid-column:1;grid-row:1}
+ .icons .hide-m{display:none}
+ header.open nav.main{display:flex;flex-direction:column;align-items:flex-start;gap:0;position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--line);padding:8px var(--pad) 20px}
+ header.open nav.main a{font-size:26px;padding:12px 0;width:100%;border-top:1px solid var(--line)}
+ .looks .grid,.hl .grid,.faq .grid,.vision .in{grid-template-columns:1fr}
+ .covers .grid,.disc .grid{grid-template-columns:1fr}
+ .ft{grid-template-columns:1fr 1fr}.ft .first{grid-column:1/-1}
+ .dlg .cmp{grid-template-columns:1fr}
+ .usp .opt{display:none}
+}
+@media (max-width:560px){.rail{grid-auto-columns:82%}.hero{min-height:600px}.press img{height:24px}.ft{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<div class="ann"><b>Grösster Sale des Jahres</b> &nbsp;|&nbsp; Bis zu 63 % im 2in1 Set + CHF 690 Geschenke</div>
+
+<header>
+ <div class="wrap hdr">
+  <button class="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mainnav"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <a class="logo" href="https://livom.ch/" aria-label="Livom Startseite"><svg viewBox="0 0 1910 425" aria-hidden="true"><use href="#livom-logo"/></svg></a>
+  <nav class="main" id="mainnav" aria-label="Hauptmenü">
+   <a href="https://livom.ch/collections/modulare-sofas">Sofas</a>
+   <a href="https://livom.ch/products/schlafsofa-nora-2-sitzer">Schlafsofa</a>
+   <a href="https://livom.ch/collections/configurator">Konfigurator</a>
+   <a href="https://livom.ch/collections/kissen-sets">Accessoires</a>
+   <a href="https://livom.ch/collections/stoffmuster">Stoffmuster</a>
+   <a href="https://livom.ch/pages/showrooms">Showrooms</a>
+  </nav>
+  <div class="icons">
+   <a class="hide-m" href="https://livom.ch/pages/showrooms" aria-label="Showroom finden"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></a>
+   <a class="hide-m" href="https://livom.ch/account" aria-label="Konto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></a>
+   <a href="https://livom.ch/cart" aria-label="Warenkorb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></a>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="hero" aria-label="Livom Sofas">
+ <img class="poster" src="https://livom.ch/cdn/shop/files/preview_images/003f09ea9d7f493e883e449895c48fed.thumbnail.0000000000.jpg?width=1600" alt="" fetchpriority="high">
+ <video autoplay muted loop playsinline preload="none" poster="https://livom.ch/cdn/shop/files/preview_images/003f09ea9d7f493e883e449895c48fed.thumbnail.0000000000.jpg?width=1600" data-src="https://livom.ch/cdn/shop/videos/c/vp/003f09ea9d7f493e883e449895c48fed/003f09ea9d7f493e883e449895c48fed.HD-720p-3.0Mbps-98382369.mp4"></video>
+ <div class="wrap in">
+  <h1>Dein Sofa fürs Leben.</h1>
+  <p>Modular, waschbar, individuell. Handgefertigt in Europa, kostenlos geliefert und montiert.
+   <span class="offer">Grösster Sale des Jahres: bis zu 63 % im 2in1 Set, plus CHF 690 Geschenke.</span></p>
+  <div class="ctas">
+   <a class="btn light" href="https://livom.ch/collections/modulare-sofas">Alle Sofas ansehen</a>
+   <a class="btn ghost" href="https://livom.ch/pages/showrooms">Showroom-Termin buchen</a>
+  </div>
+ </div>
+</section>
+
+<div class="usp"><span>Modular erweiterbar</span> | <span>Wechsel- &amp; waschbare Bezüge</span> | <span>100 Tage Probesitzen*</span><span class="opt"> | <span>Kostenlose Lieferung und Montage</span> | <span>5 Jahre Garantie</span></span></div>
+
+<div class="press" aria-label="Bekannt aus">
+ <div class="wrap row">
+  <img src="https://livom.ch/cdn/shop/files/Hoehle-der-Loewen.webp?width=300" alt="Die Höhle der Löwen" loading="lazy">
+  <img src="https://livom.ch/cdn/shop/files/Elle.png?width=240" alt="Elle" loading="lazy">
+  <img src="https://livom.ch/cdn/shop/files/vogue_CD.png?width=240" alt="Vogue" loading="lazy">
+  <img src="https://livom.ch/cdn/shop/files/Grazia_Logo_og.png?width=240" alt="Grazia" loading="lazy">
+  <img src="https://livom.ch/cdn/shop/files/zuhause-wohnen-gray-transparent.png?width=240" alt="Zuhause Wohnen" loading="lazy">
+  <img src="https://livom.ch/cdn/shop/files/Awards_1.png?width=200" alt="German Design Award 2026" loading="lazy">
+ </div>
+</div>
+
+<section class="sec">
+ <div class="wrap">
+  <div class="sec-head"><h2>Unsere Bestseller</h2><a class="link" href="https://livom.ch/collections/modulare-sofas">Alle Modelle entdecken</a></div>
+  <div class="rail">
+   <a class="card" href="https://livom.ch/products/modulares-sofa-harvey-4-sitzer-l"><div class="ph"><img src="https://livom.ch/cdn/shop/files/harvey-L-4-cord-glacier-frontal_16ac46d6-93a7-475b-b256-ff4bac6dd8fd.jpg?width=720" alt="Modulares Sofa Harvey L in Cord Glacier" loading="lazy"><div class="badge"><span>-55%</span><span class="alt">Bestseller</span></div></div><h3>Harvey L 4-Sitzer mit Schlaffunktion</h3><div class="price"><b>3,520 SFr.</b><s>7,825 SFr.</s></div></a>
+   <a class="card" href="https://livom.ch/products/modulares-sofa-nina-l"><div class="ph"><img src="https://livom.ch/cdn/shop/files/Nina_Ecksofa-4-Sitzer_Boucle_Vanilla.jpg?width=720" alt="Modulares Ecksofa Nina in Bouclé Vanilla" loading="lazy"><div class="badge"><span>-55%</span><span class="alt">Bestseller</span></div></div><h3>Ecksofa Nina 4-Sitzer mit Schlaffunktion</h3><div class="price"><b>2,530 SFr.</b><s>5,625 SFr.</s></div></a>
+   <a class="card" href="https://livom.ch/products/modulares-sofa-luma-l-4-sitzer-mit-schlaffunktion"><div class="ph"><img src="https://livom.ch/cdn/shop/files/luma-4-boucle-navy-frontal_339833f7-9df7-4345-bf6d-f8386edec67c.jpg?width=720" alt="Modulares Sofa Luma L in Bouclé Navy" loading="lazy"><div class="badge"><span>-55%</span><span class="alt">New · Premium Line</span></div></div><h3>Luma L 4-Sitzer mit Schlaffunktion</h3><div class="price"><b>3,460 SFr.</b><s>7,690 SFr.</s></div></a>
+   <a class="card" href="https://livom.ch/products/modulares-sofa-terra-l-4-sitzer-mit-schlaffunktion"><div class="ph"><img src="https://livom.ch/cdn/shop/files/Terra-L-4Sitzer-standard-right-fuego-cinnamon-frontal_fd20ef4c-7b25-49f2-a129-3335f184493e.jpg?width=720" alt="Modulares Sofa Terra L in Fuego Cinnamon" loading="lazy"><div class="badge"><span>-55%</span><span class="alt">Premium Line</span></div></div><h3>Terra L 4-Sitzer mit Schlaffunktion</h3><div class="price"><b>3,200 SFr.</b><s>7,115 SFr.</s></div></a>
+   <a class="card" href="https://livom.ch/products/modulares-sofa-aera-2-5-sitzer-mit-hocker"><div class="ph"><img src="https://livom.ch/cdn/shop/files/aera-2_5seaterlongchair-ml-Cord-Taupe-Frontal_df21ffeb-47a6-4623-bb47-1cfb5f63da8a.jpg?width=720" alt="Modulares Sofa Aera in Cord Taupe" loading="lazy"><div class="badge"><span>-55%</span><span class="alt">Premium Line</span></div></div><h3>Aera 2.5-Sitzer mit Hocker und Schlaffunktion</h3><div class="price"><b>3,280 SFr.</b><s>7,290 SFr.</s></div></a>
+   <a class="card" href="https://livom.ch/products/modulares-sofa-donna-mit-schlaffunktion"><div class="ph"><img src="https://livom.ch/cdn/shop/files/Donna_4-Sitzer_H_Linea_Turtle_ff820bef-8a1e-46c0-aa49-7765779cdca6.jpg?width=720" alt="Modulares Sofa Donna in Linea Turtle" loading="lazy"><div class="badge"><span>-55%</span><span class="alt">Bestseller</span></div></div><h3>Donna 4-Sitzer mit Schlaffunktion</h3><div class="price"><b>2,555 SFr.</b><s>5,680 SFr.</s></div></a>
+  </div>
+ </div>
+</section>
+
+<section class="sec looks" aria-labelledby="looks-h">
+ <div class="wrap grid">
+  <div>
+   <h2 id="looks-h">1 Sofa.<br>2 Looks.</h2>
+   <p>Zieh den Regler und sieh selbst: Mit dem 2in1 Set bekommst du dein Sofa mit einem zweiten Bezug dazu. Neue Farbe, wann immer dir danach ist.</p>
+   <ul>
+    <li>2in1 Set: Sofa + Wechselbezug, bis zu 63 % günstiger</li>
+    <li>Kissen-Set und Pflegeset gratis dazu</li>
+    <li>Bezüge abziehbar und waschbar bei 30 °C</li>
+   </ul>
+   <a class="btn light" href="https://livom.ch/pages/black-weeks">2in1 Set ansehen</a>
+  </div>
+  <div class="ba" id="ba" style="--x:50%">
+   <img src="https://livom.ch/cdn/shop/files/sofa_slider_inverted.png?width=1100" alt="Dasselbe Sofa mit grünem Bezug" loading="lazy">
+   <img class="top" src="https://livom.ch/cdn/shop/files/magnific_chage-the-sofa-color-to-t_5jJSweSKxe_1.png?width=1100" alt="Sofa mit hellem Bezug" loading="lazy">
+   <div class="bar"></div>
+   <div class="knob"><svg viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg></div>
+   <span class="lab l1">Bezug 1</span><span class="lab l2">Bezug 2</span>
+   <input type="range" min="0" max="100" value="50" aria-label="Bezug vergleichen">
+  </div>
+ </div>
+</section>
+
+<section class="sec hl" aria-labelledby="hl-h">
+ <div class="wrap grid">
+  <div class="intro">
+   <h2 id="hl-h">Was zählt wirklich bei einem Sofa?</h2>
+   <p>Alle Livom Sofas sind modular und waschbar: für Umzüge, neue Räume oder spontane Ideen. So bleibt dein Sofa so wandelbar wie dein Leben.</p>
+  </div>
+  <div class="rail">
+   <div class="tile"><div class="ph"><video muted loop playsinline preload="none" poster="https://livom.ch/cdn/shop/files/preview_images/6d12f56c119f4313900ae5244eb0678c.thumbnail.0000000000.jpg?width=600" data-src="https://livom.ch/cdn/shop/videos/c/vp/6d12f56c119f4313900ae5244eb0678c/6d12f56c119f4313900ae5244eb0678c.HD-720p-1.6Mbps-83925297.mp4"></video></div><h3>Modularität</h3><p>Anpassbar statt statisch</p></div>
+   <div class="tile"><div class="ph"><img src="https://livom.ch/cdn/shop/files/freepik__text1-generate-a-matching-prompt-fitting-your-deep__12803_1.png?width=600" alt="Hund schläft auf einem grauen Livom Sofa" loading="lazy"></div><h3>Pflegeleichtigkeit</h3><p>Waschbar statt empfindlich</p></div>
+   <div class="tile"><div class="ph"><img src="https://livom.ch/cdn/shop/files/image_7579cef1-b206-442e-96cd-f88880bfab82_1.png?width=600" alt="Paar wechselt den Sofabezug" loading="lazy"></div><h3>Designfreiheit</h3><p>Veränderbar statt einmalig</p></div>
+   <div class="tile"><div class="ph"><img src="https://livom.ch/cdn/shop/files/freepik__text1-golden-warm-glowy-text2-a-warm-intimate-indo__12804_166259e9-4e82-48c8-bbee-09d3ed95eafb.png?width=600" alt="Frau liest auf einem orangen Sofa" loading="lazy"></div><h3>100 Tage Probesitzen*</h3><p>Testbar statt blind gekauft</p></div>
+   <div class="tile"><div class="ph"><img src="https://livom.ch/cdn/shop/files/freepik__text1-a-warm-intimate-indoor-scene-featuring-a-per__39432_9b85c346-522c-4300-a258-50de64166994.png?width=600" alt="Mann entspannt auf einem beigen Sofa" loading="lazy"></div><h3>Komfortservice</h3><p>Geliefert statt geschleppt</p></div>
+   <div class="tile"><div class="ph"><img src="https://livom.ch/cdn/shop/files/freepik__text1-a-closeup-photograph-capturing-a-hand-delica__63333_1_1_dbcf4d57-9cc0-4ffe-8ec0-c61ecee7306e.jpg?width=600" alt="Hand prüft den Stoff" loading="lazy"></div><h3>5 Jahre Garantie</h3><p>Langlebig statt kurzlebig</p></div>
+   <div class="tile"><div class="ph"><img src="https://livom.ch/cdn/shop/files/Quality_Longlive_1_5fd9a665-45e6-44aa-900f-e0a054d80335_1.png?width=600" alt="Wald von oben" loading="lazy"></div><h3>Nachhaltigkeit</h3><p>Nachhaltig statt beliebig</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec covers" aria-labelledby="cv-h">
+ <div class="wrap">
+  <div class="sec-head"><h2 id="cv-h">Vorteile unserer Bezüge</h2><a class="link" href="https://livom.ch/collections/einzelne-bezuege">Einzelne Bezüge bestellen</a></div>
+  <div class="grid">
+   <div><div class="ph"><video muted loop playsinline preload="none" poster="https://livom.ch/cdn/shop/files/preview_images/58ab6f4f3e26421cb2f0dac5ac271a31.thumbnail.0000000000.jpg?width=700" data-src="https://livom.ch/cdn/shop/videos/c/vp/58ab6f4f3e26421cb2f0dac5ac271a31/58ab6f4f3e26421cb2f0dac5ac271a31.HD-1080p-2.5Mbps-84967628.mp4"></video></div><h3>Abziehbar</h3><p>Du hast Angst vor Flecken? Dann sind unsere Bezüge genau das Richtige für dich.</p></div>
+   <div><div class="ph"><video muted loop playsinline preload="none" poster="https://livom.ch/cdn/shop/files/preview_images/d809511a492f4fedaa1f723e8777c71e.thumbnail.0000000000.jpg?width=700" data-src="https://livom.ch/cdn/shop/videos/c/vp/d809511a492f4fedaa1f723e8777c71e/d809511a492f4fedaa1f723e8777c71e.HD-1080p-2.5Mbps-84967629.mp4"></video></div><h3>Waschbar</h3><p>Maschinenwaschbar und schadstoffgeprüft. Wir empfehlen 30 Grad im Schonwaschgang.</p></div>
+   <div><div class="ph"><video muted loop playsinline preload="none" poster="https://livom.ch/cdn/shop/files/preview_images/5edc324e5c1c4fcb8c1cb34bac3444c3.thumbnail.0000000000.jpg?width=700" data-src="https://livom.ch/cdn/shop/videos/c/vp/5edc324e5c1c4fcb8c1cb34bac3444c3/5edc324e5c1c4fcb8c1cb34bac3444c3.HD-1080p-2.5Mbps-84967624.mp4"></video></div><h3>Wechselbar</h3><p>Lust auf eine neue Farbe oder einen frischen Look? Bezug tauschen, fertig.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="vision" aria-labelledby="vi-h">
+ <video muted loop playsinline preload="none" poster="https://livom.ch/cdn/shop/files/preview_images/98502341f9ca4258a3278b91294930dc.thumbnail.0000000000.jpg?width=1600" data-src="https://livom.ch/cdn/shop/videos/c/vp/98502341f9ca4258a3278b91294930dc/98502341f9ca4258a3278b91294930dc.HD-1080p-2.5Mbps-84966740.mp4"></video>
+ <div class="wrap in">
+  <h2 id="vi-h">Designed for the modern human.</h2>
+  <div>
+   <p style="margin-bottom:18px">Jedes Modul, jedes Sofa, jede Stofffaser folgt derselben Idee:</p>
+   <ol>
+    <li>Flexibilität<span>als Grundprinzip.</span></li>
+    <li>Höchste Qualität<span>in jedem Detail.</span></li>
+    <li>Nachhaltigkeit<span>als Verpflichtung.</span></li>
+   </ol>
+   <p style="margin-top:26px"><a class="btn ghost" href="https://livom.ch/pages/warum-livom">Mehr erfahren</a></p>
+  </div>
+ </div>
+</section>
+
+<section class="sec disc" aria-labelledby="di-h">
+ <div class="wrap">
+  <div class="sec-head"><h2 id="di-h">So kommst du zu deinem Traumsofa.</h2></div>
+  <div class="grid">
+   <a href="https://livom.ch/pages/showrooms"><div class="ph"><img src="https://livom.ch/cdn/shop/files/cfd55688-80b4-43bd-9463-295e3f98ce72_1.png?width=800" alt="Livom Showroom mit Stoffen und Sofas" loading="lazy"></div><h3>Erlebe unsere Sofas vor Ort</h3><span>Persönliche Beratung buchen</span></a>
+   <a href="https://livom.ch/collections/stoffmuster"><div class="ph"><img src="https://livom.ch/cdn/shop/files/Frame_776_1_1.png?width=800" alt="Drei Livom Stoffmuster in der Hand" loading="lazy"></div><h3>Fünf kostenlose Stoffmuster</h3><span>Jetzt bestellen</span></a>
+   <a href="https://livom.ch/collections/configurator"><div class="ph"><img src="https://livom.ch/cdn/shop/files/58f6e2a0-3f0d-4e43-87de-95b813fcbe1e.webp?width=800" alt="Livom Sofa-Konfigurator auf dem Laptop" loading="lazy"></div><h3>Dein Sofa, dein Stil</h3><span>Sofa gestalten</span></a>
+  </div>
+ </div>
+</section>
+
+<section class="sec rev" aria-labelledby="rv-h">
+ <div class="wrap">
+  <div class="sec-head"><h2 id="rv-h">Das sagen unsere Kunden.</h2><a class="link" href="https://livom.ch/pages/bewertungen">Alle Bewertungen lesen</a></div>
+  <div class="rail">
+   <article class="quote"><div class="stars" aria-label="5 von 5 Sternen">★★★★★</div><h3>Super zufrieden!</h3><p>Ehrlich gesagt hätte ich nicht gedacht, dass meine Frau und ich so begeistert von unserem neuen Sofa …</p><small>Harvey | Konfiguriert</small></article>
+   <article class="quote"><div class="stars" aria-label="5 von 5 Sternen">★★★★★</div><h3>Sofa bei Livom – absolute Empfehlung!</h3><p>Wir sind total begeistert! Das Sofa überzeugt durch eine hervorragende Qualität, super bequemen …</p><small>Harvey | Konfiguriert</small></article>
+   <article class="quote"><div class="stars" aria-label="5 von 5 Sternen">★★★★★</div><h3>Beste Entscheidung</h3><p>Wir lieben unser Harvey XL schon jetzt sehr. Schöne feste Polster, im Gegensatz zu …</p><small>Harvey | Konfiguriert</small></article>
+   <article class="quote"><div class="stars" aria-label="5 von 5 Sternen">★★★★★</div><h3>Begeistert!</h3><p>Ich bin von meinem LIVOM COUCH absolut begeistert. Es erfüllt alle meine Anforderungen …</p><small>Harvey | Konfiguriert</small></article>
+   <article class="quote"><div class="stars" aria-label="5 von 5 Sternen">★★★★★</div><h3>Harvey XL</h3><p>Sehr bequeme Lounge-Garnitur, wo jeder seine Kuschelecke findet. Die passenden Kissen runden …</p><small>Harvey | Konfiguriert</small></article>
+  </div>
+ </div>
+</section>
+
+<section class="sec insp" aria-labelledby="in-h">
+ <div class="wrap">
+  <div class="sec-head"><h2 id="in-h">Inspiration für dein Stück Geborgenheit</h2></div>
+  <div class="rail">
+   <a class="card" href="https://livom.ch/collections/harvey"><div class="ph"><img src="https://livom.ch/cdn/shop/files/Product_Card_Harvey_Desktop_1.png?width=640" alt="Harvey U-Form in Cord Anthrazit" loading="lazy"></div><small>Cord Anthrazit</small><h3>Modulares Sofa Harvey U-Form</h3></a>
+   <a class="card" href="https://livom.ch/collections/terra"><div class="ph"><img src="https://livom.ch/cdn/shop/files/Product_Card_Terra.png?width=640" alt="Terra L 4-Sitzer in Fuego Brown" loading="lazy"></div><small>Fuego Brown</small><h3>Modulares Sofa Terra L 4-Sitzer</h3></a>
+   <a class="card" href="https://livom.ch/collections/aera"><div class="ph"><img src="https://livom.ch/cdn/shop/files/Product_Card_Aera_Desktop_1.png?width=640" alt="Aera 2.5-Sitzer mit Hocker in Bouclé Cloud" loading="lazy"></div><small>Bouclé Cloud</small><h3>Modulares Sofa Aera 2.5-Sitzer mit Hocker</h3></a>
+   <a class="card" href="https://livom.ch/collections/katrina"><div class="ph"><img src="https://livom.ch/cdn/shop/files/Product_Card_Katrina_Desktop_1.png?width=640" alt="Freie Konfiguration von Katrina in Linea Blush" loading="lazy"></div><small>Linea Blush</small><h3>Freie Konfiguration von Katrina</h3></a>
+   <a class="card" href="https://livom.ch/collections/nina"><div class="ph"><img src="https://livom.ch/cdn/shop/files/Product_Card_Nina_Desktop_1.png?width=640" alt="Freie Konfiguration von Nina in Bouclé Navy" loading="lazy"></div><small>Bouclé Navy</small><h3>Freie Konfiguration von Nina</h3></a>
+  </div>
+ </div>
+</section>
+
+<section class="sec faq" aria-labelledby="fq-h">
+ <div class="wrap grid">
+  <div><h2 id="fq-h">Fragen &amp; Antworten</h2><p style="margin-top:16px">Die fünf häufigsten Fragen auf einen Blick. <a class="link" href="https://livom.ch/pages/fragen-antworten">Alle Fragen</a></p></div>
+  <div>
+   <details><summary>Wo werden eure Sofas hergestellt?</summary><p>Unsere Sofas werden in Handarbeit in Europa von Herstellern produziert, die auf Sofas spezialisiert sind.</p></details>
+   <details><summary>Wie lange sind die Lieferzeiten?</summary><p>Die aktuelle Lieferzeit findest du direkt auf der jeweiligen Produktseite. Da sich Verfügbarkeiten und Produktionskapazitäten laufend ändern können, ist die dort angezeigte Lieferzeit stets die verlässlichste Angabe für dein ausgewähltes Sofa. Nach deiner Bestellung halten wir dich per E-Mail über den Status und die Lieferung auf dem Laufenden.</p></details>
+   <details><summary>Bei welcher Temperatur kann ich die Bezüge waschen?</summary><p>Wir empfehlen, die Bezüge bei 30 °C im Schonwaschgang zu waschen.</p></details>
+   <details><summary>Wie werden die Sofamodule miteinander verbunden?</summary><p>Je nach Modell und Konfiguration mit passenden Verbindungselementen, zum Beispiel Krokodil-Verbindern oder Klett-Elementen. Sie sind im Lieferumfang enthalten, halten die Module im Alltag sicher an ihrem Platz und lassen sich jederzeit wieder lösen, damit du dein Sofa neu anordnen kannst.</p></details>
+   <details><summary>Kann ich einzelne Bezüge nachbestellen?</summary><p>Ja, jederzeit. Du findest sie unter Accessoires → Ersatzbezüge → Einzelne Bezüge.</p></details>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="ft">
+   <div class="first">
+    <a class="logo" href="https://livom.ch/" aria-label="Livom"><svg viewBox="0 0 1910 425" aria-hidden="true"><use href="#livom-logo"/></svg></a>
+    <p class="big">dein sofa fürs leben.</p>
+    <p style="margin-top:22px"><a class="btn light" href="https://livom.ch/pages/showrooms">Showroom in deiner Nähe finden</a></p>
+   </div>
+   <div><h4>Über uns</h4><ul><li><a href="https://livom.ch/pages/warum-livom">Warum Livom</a></li><li><a href="https://livom.ch/pages/modular">Modularität</a></li><li><a href="https://livom.ch/pages/bewertungen">Bewertungen</a></li><li><a href="https://livom.ch/pages/nachhaltigkeit">Nachhaltigkeit</a></li><li><a href="https://livom.ch/pages/aqua-splash-trendfarbe-2027">Trendfarbe 2027</a></li><li><a href="https://livom.ch/pages/jobs">Jobs</a></li></ul></div>
+   <div><h4>Support</h4><ul><li><a href="https://livom.ch/pages/bestellstatus-einsehen">Bestellstatus</a></li><li><a href="https://livom.ch/pages/showrooms">Showrooms</a></li><li><a href="https://livom.ch/pages/fragen-antworten">Häufige Fragen</a></li><li><a href="https://livom.ch/collections/stoffmuster">Stoffmuster</a></li><li><a href="https://livom.ch/pages/kontakt">Kontakt</a></li></ul></div>
+   <div><h4>Kontakt</h4><ul><li>Livom Möbel AG</li><li>Nordstrasse 13, 8580 Amriswil</li><li><a href="tel:+41712448007">+41 71 244 80 07</a></li><li>Mo.–Fr. 08:00–12:00, 13:30–17:00</li><li>Sa. 08:00–16:30</li><li><a href="mailto:ch@livom.com">ch@livom.com</a></li></ul></div>
+  </div>
+  <div class="fbot"><span>American Express · Apple Pay · Google Pay · Klarna · Mastercard · Visa · TWINT · PowerPay</span><span>AGB | Datenschutz | Impressum</span></div>
+ </div>
+</footer>
+
+<div class="credit">Unsolicited redesign concept by Dhruv Paleja, not affiliated with Livom. Bilder, Texte und Preise (Stand 6. Dez. 2026) von livom.ch. <button type="button" id="openLog">Was hat sich geändert?</button></div>
+
+<dialog id="log" aria-labelledby="log-h">
+ <div class="dlg">
+  <button class="x" type="button" aria-label="Schliessen" id="closeLog">×</button>
+  <h2 id="log-h">Gleiche Seite, ein Zehntel des Gewichts.</h2>
+  <p>Inhalt, Bilder, Preise und Schriften sind eure. Gebaut habe ich sie neu, ohne Ballast.</p>
+  <div class="cmp">
+   <figure><img src="before.jpg" alt="Die heutige Livom-Startseite am 6. Dezember" loading="lazy"><figcaption>livom.ch heute (6. Dez.): Cyber-Week-Popup über dem Hero, Countdown, „Showroom-Termine werden knapp“.</figcaption></figure>
+   <figure><img src="after.jpg" alt="Die neu gebaute Startseite" loading="lazy"><figcaption>Neu: das Sofa zuerst, das aktuelle Angebot in einer Zeile, kein Popup.</figcaption></figure>
+  </div>
+  <table>
+   <tr><th></th><th>livom.ch heute</th><th>Neu gebaut</th></tr>
+   <tr><td>Übertragene Daten beim Laden</td><td>10.0 MB</td><td>0.4 MB</td></tr>
+   <tr><td>Anfragen</td><td>366</td><td>12</td></tr>
+   <tr><td>HTML der Startseite</td><td>1,057 KB</td><td>40 KB</td></tr>
+   <tr><td>Scripts / Domains</td><td>80 / 38</td><td>1 kleines Inline-Script / nur livom.ch</td></tr>
+   <tr><td>„Cyber Week“ nach dem 1. Dez.</td><td>Hero, Menü, Popup, 2in1-Block</td><td>entfernt</td></tr>
+  </table>
+  <p style="margin-top:16px;font-size:13px;color:#555">Gemessen am 6. Dez. 2026 im selben Chrome (Desktop), gleicher Rechner, gleiche Leitung, Ressourcen-Timing nach dem Laden. Videos laden erst, wenn sie ins Bild scrollen.</p>
+ </div>
+</dialog>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="livom-logo" viewBox="0 0 1910 425"><path d="M468.04,3.53h71.65l129.11,361.8c0-26.41,7.79-61.82,25.8-124.22,13.19-43.81,74.41-194.44,26.41-240.64h29.4c3,0,6.6,1.8,9,3.6,27,17.4,1.8,86.41-7.81,113.42-22.8,63.01-54.61,122.42-67.2,189.04-6.01,28.19-14.41,61.8-4.21,90.01.61,2.41,7.81,21.61,8.4,24h-64.43L468.04,3.53Z"></path><path d="M1909.88,81.16c0,11.7-2.06,22.35-6.17,31.95-4.1,9.61-9.67,17.83-16.71,24.64-7.02,6.82-15.18,12.12-24.42,15.87-9.26,3.76-18.98,5.64-29.15,5.64-11.27,0-21.6-1.99-31-5.96-9.4-3.97-17.47-9.42-24.24-16.39-6.75-6.96-12.03-15.21-15.87-24.74-3.82-9.53-5.73-19.88-5.73-31.02,0-11.69,2.04-22.34,6.15-31.95,4.11-9.6,9.67-17.82,16.71-24.64,7.04-6.82,15.21-12.11,24.54-15.87,9.33-3.76,19.14-5.63,29.44-5.63s19.88,1.88,29.15,5.63c9.25,3.76,17.4,9.06,24.42,15.87,7.04,6.82,12.61,15.04,16.71,24.64,4.11,9.61,6.17,20.26,6.17,31.95ZM1893.18,81.16c0-9.47-1.53-18.17-4.59-26.1-3.08-7.94-7.32-14.75-12.75-20.46-5.44-5.71-11.76-10.13-19-13.26-7.24-3.13-15.04-4.7-23.4-4.7s-16.38,1.57-23.69,4.7c-7.31,3.14-13.68,7.55-19.12,13.26-5.42,5.71-9.67,12.53-12.73,20.46-3.06,7.94-4.59,16.64-4.59,26.1,0,8.91,1.38,17.27,4.16,25.06,2.79,7.8,6.8,14.62,12.02,20.47,5.22,5.85,11.52,10.48,18.9,13.89,7.38,3.42,15.74,5.12,25.05,5.12,8.36,0,16.16-1.56,23.4-4.7,7.24-3.13,13.56-7.55,19-13.26,5.42-5.71,9.67-12.5,12.75-20.36,3.06-7.87,4.59-16.6,4.59-26.22ZM1817.99,125.86h-14.19V39.4h32.78c10.44,0,18.3,1.95,23.59,5.85,5.3,3.9,7.94,10.24,7.94,19.01,0,7.79-2.16,13.5-6.48,17.12-4.32,3.62-9.67,5.78-16.08,6.48l24.24,38.01h-16.09l-22.33-36.96h-13.38v36.96ZM1833.87,76.78c2.65,0,5.18-.1,7.63-.31,2.43-.2,4.55-.8,6.36-1.77,1.82-.98,3.28-2.34,4.38-4.08,1.12-1.73,1.68-4.21,1.68-7.41,0-2.64-.59-4.73-1.78-6.26-1.17-1.54-2.69-2.72-4.49-3.55-1.8-.84-3.82-1.36-6.05-1.57-2.23-.2-4.38-.31-6.48-.31h-17.13v25.26h15.87Z"></path><path d="M18.18,52.4c0-6.92-1.52-14.5-4.54-22.72-3.03-8.22-6.07-14.71-9.09-19.48L0,3.06h99.99c-12.12,17.32-18.18,33.76-18.18,49.34v318.78c0,9.53,2.05,18.08,6.17,25.65,4.11,7.58,10.06,11.36,17.85,11.36h88.3c11.25,0,21.75-1.51,31.49-4.54,9.74-3.02,17.42-6.59,23.05-10.71,5.62-4.11,10.49-8.22,14.61-12.34,4.11-4.11,7.03-7.68,8.77-10.71l1.95-4.54-5.84,55.19H0c12.11-17.31,18.18-33.76,18.18-49.34V52.4Z"></path><path d="M338.68,52.4c0-6.92-1.62-14.5-4.87-22.72-3.25-8.22-6.39-14.71-9.41-19.48l-4.55-7.14h101.28c-12.12,17.32-18.18,33.76-18.18,49.34v318.78c0,6.93,1.51,14.51,4.54,22.72,3.02,8.23,6.06,14.72,9.09,19.48l4.54,7.14h-101.28c12.55-17.31,18.83-33.76,18.83-49.34V52.4Z"></path><path d="M1698.87,52.4v318.78c0,6.93,1.62,14.51,4.87,22.72,3.25,8.23,6.38,14.72,9.41,19.48l4.54,7.14h-101.28c12.55-17.31,18.83-33.76,18.83-49.34V71.23l-171.4,353.2h-9.74l-181.79-365.53v312.29c0,6.93,1.4,14.51,4.22,22.72,2.81,8.23,5.73,14.72,8.76,19.48l3.9,7.14h-46.1c11.25-17.31,16.88-33.76,16.88-49.34V52.4c0-6.92-1.41-14.5-4.22-22.72-2.82-8.22-5.52-14.71-8.12-19.48l-4.54-7.14h68.17l174,349.95,149.98-308.4V3.06h82.46c-12.56,17.32-18.83,33.76-18.83,49.34Z"></path><path d="M846.75,62.12C887.53,20.71,937.87,0,997.76,0s110.23,20.71,151.01,62.12c40.78,41.42,61.17,91.65,61.17,150.69s-20.39,109.18-61.17,150.37c-40.78,41.21-91.12,61.8-151.01,61.8s-110.23-20.6-151.01-61.8c-40.78-41.2-61.17-91.32-61.17-150.37s20.39-109.27,61.17-150.69ZM1017.51,407.79c43.74,0,76.99-18.48,99.72-55.43,22.72-36.96,31.32-83.47,25.81-139.54-5.1-56.49-22.62-103.11-52.57-139.86-29.95-36.73-67.22-55.11-111.82-55.11s-77.64,18.38-100.35,55.11c-22.73,36.75-31.33,83.37-25.81,139.86,5.1,55.66,23.04,102.06,53.84,139.22,30.79,37.17,67.86,55.75,111.18,55.75Z"></path></symbol>
+</svg>
+
+<script>
+// mobile menu
+(function(){var b=document.querySelector('.burger'),h=document.querySelector('header');b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)})})();
+// before/after cover slider
+(function(){var ba=document.getElementById('ba');if(!ba)return;var r=ba.querySelector('input');r.addEventListener('input',function(){ba.style.setProperty('--x',r.value+'%')});})();
+// load videos only when visible
+(function(){var vids=[].slice.call(document.querySelectorAll('video[data-src]'));var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(!('IntersectionObserver' in window)||reduce)return;
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(!v.src){v.src=v.dataset.src}v.play().catch(function(){})}else if(v.src){v.pause()}})},{rootMargin:'200px'});
+ vids.forEach(function(v){io.observe(v)});})();
+// change log dialog
+(function(){var d=document.getElementById('log');document.getElementById('openLog').onclick=function(){d.showModal()};document.getElementById('closeLog').onclick=function(){d.close()};})();
+</script>
+</body>
+</html>
